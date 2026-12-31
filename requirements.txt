@@ -1,0 +1,14 @@
+langchain
+langchain-huggingface
+langchain-cohere
+langchain-chroma
+langchain-community
+chromadb
+fastapi
+uvicorn
+streamlit
+ragas
+python-dotenv
+sentence-transformers
+pypdf
+rank_bm25

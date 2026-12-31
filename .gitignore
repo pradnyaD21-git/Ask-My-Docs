@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+# Environment Variables & Secrets (CRITICAL)
+.env
+*.env
+
+# Vector Store & Local Databases
+chroma_db/
+uploads/
+*.pkl
+bm25_index.pkl
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
